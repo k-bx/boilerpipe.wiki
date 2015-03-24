@@ -9,7 +9,7 @@ Boilerpipe consists of the following components:
 
 ## Components
 
-See the [API Javadocs](/boilerpipe-core/javadoc) for details.
+See the [API Javadocs](../tree/master/boilerpipe-core/javadoc) for details.
 
 ## HTML Parser
 
