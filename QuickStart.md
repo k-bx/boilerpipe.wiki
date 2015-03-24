@@ -20,7 +20,7 @@ URL url = new URL("http://www.example.com/some-location/index.html");
 String text = ArticleExtractor.INSTANCE.getText(url);
 ```
 
-Please also have a look at the [demo classes](/boilerpipe-core/src/demo/de/l3s/boilerpipe/demo).
+Please also have a look at the [demo classes](../boilerpipe-core/src/demo/de/l3s/boilerpipe/demo).
 
 Even though there is a [DefaultExtractor](/boilerpipe-core/src/main/de/l3s/boilerpipe/extractors/DefaultExtractor.java) which should work somehow well on any type of content, there are [other extractors](/boilerpipe-core/src/main/de/l3s/boilerpipe/BoilerpipeExtractor.java) that may be more suitable for particular content scenarios. For example, [ArticleExtractor](/boilerpipe-core/src/main/de/l3s/boilerpipe/extractors/ArticleExtractor.java) adds some heuristics to extract the main content from a news page (this the usual scenario for boilerplate removal, so use this unless you are absolutely sure what you are doing). There is also [NumWordsRulesExtractor](/boilerpipe-core/src/main/de/l3s/boilerpipe/extractors/NumWordsRulesExtractor.java) which resembles the number-of-words-based decision tree presented in the WSDM 2010 Paper (Algorithm 2).
 
