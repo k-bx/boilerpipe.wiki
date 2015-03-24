@@ -2,7 +2,7 @@
 
 Probably not. But you should give it a try. The algorithms used in Boilerpipe should be quite content-independent.
 
-Please make sure that you first try with English text, preferably from News or Blog sites (the algorithms have been trained on such data). Then attempt to extract text from other sources and see how it goes. If you extract non-English text you might need to change some parameters (this is not yet automatized). See the [WSDM 2010 paper](/papers/wsdm187-kohlschuetter.pdf) for details.
+Please make sure that you first try with English text, preferably from News or Blog sites (the algorithms have been trained on such data). Then attempt to extract text from other sources and see how it goes. If you extract non-English text you might need to change some parameters (this is not yet automatized). See the [WSDM 2010 paper](../tree/master/papers/wsdm187-kohlschuetter.pdf) for details.
 
 If your page is really short, i.e. it contains few words (or just one sentence per paragraph etc.), you might get worse results than for longer ones.
 
