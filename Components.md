@@ -39,6 +39,6 @@ HTML Highlighter
 For showcase and debugging purposes you can use the HTMLHighlighter class. It returns a modified HTML that shows the extracted main content marked yellow.
 Theoretical Background
 
-To understand why boilerpipe works read the paper ["Boilerplate Detection using Shallow Text Features" by Christian Kohlschütter et al.](/papers/wsdm187-kohlschuetter.pdf), presented at WSDM 2010 -- The Third ACM International Conference on Web Search and Data Mining New York City, NY USA.
+To understand why boilerpipe works read the paper ["Boilerplate Detection using Shallow Text Features" by Christian Kohlschütter et al.](../tree/master/papers/wsdm187-kohlschuetter.pdf), presented at WSDM 2010 -- The Third ACM International Conference on Web Search and Data Mining New York City, NY USA.
 
 Please note that boilerpipe is a re-implementation of the code used in this paper. We have found some minor differences between the two implementations, which we have planned to fix in a later release of boilerpipe. 
