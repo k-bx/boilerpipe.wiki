@@ -34,11 +34,15 @@ To work with the source, clone a version from GitHub.
 
 To build the distribution jars and archives from the sources just run the build.xml ant script:
 
-   ant
+```
+ant
+```
 
 To just build the jar files run
 
-   ant jars
+```
+ant jars
+```
 
 ## FIXME: Maven Repository
 
